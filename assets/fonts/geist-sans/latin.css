@@ -1,0 +1,21 @@
+/* Geist Sans — latin 400 & 600 (bundled locally for WordPress.org compliance). */
+
+@font-face {
+	font-family: "Geist Sans";
+	font-style: normal;
+	font-display: swap;
+	font-weight: 400;
+	src:
+		url("./geist-sans-latin-400-normal.woff2") format("woff2"),
+		url("./geist-sans-latin-400-normal.woff") format("woff");
+}
+
+@font-face {
+	font-family: "Geist Sans";
+	font-style: normal;
+	font-display: swap;
+	font-weight: 600;
+	src:
+		url("./geist-sans-latin-600-normal.woff2") format("woff2"),
+		url("./geist-sans-latin-600-normal.woff") format("woff");
+}

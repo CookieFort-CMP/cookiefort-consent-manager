@@ -1,0 +1,463 @@
+/**
+ * CookieFort WordPress admin — aligned with cookiefort.com marketing chrome.
+ */
+
+.cookiefort-admin {
+	--cf-brand-primary: #34a853;
+	--cf-brand-primary-dark: #2d9249;
+	--cf-mkt-primary: #006c49;
+	--cf-mkt-primary-container: #34a853;
+	--cf-on-surface: #0b1c30;
+	--cf-on-surface-variant: #4a5c52;
+	--cf-outline-variant: #d8e0da;
+	--cf-surface-container: #f3f5f3;
+	--cf-surface-container-low: #f8faf8;
+	--cf-surface-container-high: #eef1ee;
+	--cf-cta-bg: #4caf7c;
+	--cf-cta-text: #1b3022;
+	--cf-radius: 14px;
+	--cf-radius-sm: 10px;
+	--cf-shadow: 0 1px 2px rgb(11 28 48 / 6%), 0 8px 24px rgb(11 28 48 / 6%);
+	--cf-font: "Geist Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+
+	max-width: 960px;
+	font-family: var(--cf-font);
+	color: var(--cf-on-surface);
+}
+
+.cookiefort-admin *,
+.cookiefort-admin *::before,
+.cookiefort-admin *::after {
+	box-sizing: border-box;
+}
+
+.cookiefort-admin__header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 20px 24px;
+	margin: 8px 0 28px;
+	padding: 24px 28px;
+	background: linear-gradient(135deg, var(--cf-surface-container-low) 0%, #fff 55%, var(--cf-surface-container-high) 100%);
+	border: 1px solid var(--cf-outline-variant);
+	border-radius: calc(var(--cf-radius) + 2px);
+	box-shadow: var(--cf-shadow);
+}
+
+.cookiefort-admin__brand {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	flex: 1 1 280px;
+	min-width: 0;
+}
+
+.cookiefort-admin__logo {
+	display: block;
+	width: auto;
+	height: 36px;
+	max-width: 200px;
+}
+
+.cookiefort-admin__title-wrap {
+	min-width: 0;
+}
+
+.cookiefort-admin__eyebrow {
+	margin: 0 0 4px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--cf-mkt-primary);
+}
+
+.cookiefort-admin__title {
+	margin: 0;
+	padding: 0;
+	font-size: 1.35rem;
+	font-weight: 600;
+	line-height: 1.2;
+	color: var(--cf-on-surface);
+}
+
+.cookiefort-admin__intro {
+	margin: 6px 0 0;
+	max-width: 42rem;
+	font-size: 14px;
+	line-height: 1.55;
+	color: var(--cf-on-surface-variant);
+}
+
+.cookiefort-admin__intro a {
+	color: var(--cf-mkt-primary);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.cookiefort-admin__intro a:hover,
+.cookiefort-admin__intro a:focus {
+	color: var(--cf-brand-primary-dark);
+	text-decoration: underline;
+}
+
+.cookiefort-admin__header-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.cookiefort-admin__grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+	gap: 20px;
+}
+
+@media (max-width: 782px) {
+	.cookiefort-admin__grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.cookiefort-card {
+	background: #fff;
+	border: 1px solid var(--cf-outline-variant);
+	border-radius: var(--cf-radius);
+	box-shadow: var(--cf-shadow);
+	padding: 22px 24px 24px;
+}
+
+.cookiefort-card__title {
+	margin: 0 0 6px;
+	padding: 0;
+	font-size: 1rem;
+	font-weight: 600;
+	color: var(--cf-on-surface);
+}
+
+.cookiefort-card__subtitle {
+	margin: 0 0 20px;
+	font-size: 13px;
+	line-height: 1.5;
+	color: var(--cf-on-surface-variant);
+}
+
+.cookiefort-admin .form-table {
+	margin-top: 0;
+}
+
+.cookiefort-admin .form-table th {
+	padding: 14px 10px 14px 0;
+	font-weight: 600;
+	color: var(--cf-on-surface);
+	width: 160px;
+}
+
+.cookiefort-admin .form-table td {
+	padding: 12px 0;
+}
+
+.cookiefort-admin input[type="text"].regular-text {
+	width: 100%;
+	max-width: 360px;
+	padding: 10px 12px;
+	border: 1px solid var(--cf-outline-variant);
+	border-radius: var(--cf-radius-sm);
+	background: var(--cf-surface-container-low);
+	color: var(--cf-on-surface);
+	box-shadow: none;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cookiefort-admin input[type="text"].regular-text:focus {
+	border-color: var(--cf-brand-primary);
+	box-shadow: 0 0 0 3px rgb(52 168 83 / 18%);
+	outline: none;
+}
+
+.cookiefort-admin .description {
+	margin-top: 8px;
+	color: var(--cf-on-surface-variant);
+	font-size: 12px;
+}
+
+.cookiefort-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	cursor: pointer;
+	user-select: none;
+}
+
+.cookiefort-toggle input[type="checkbox"] {
+	width: 18px;
+	height: 18px;
+	margin: 0;
+	accent-color: var(--cf-mkt-primary);
+}
+
+.cookiefort-toggle__label {
+	font-size: 14px;
+	color: var(--cf-on-surface);
+}
+
+.cookiefort-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	min-height: 40px;
+	padding: 0 18px;
+	border-radius: var(--cf-radius);
+	border: 1px solid transparent;
+	font-family: inherit;
+	font-size: 13px;
+	font-weight: 700;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, filter 0.15s ease;
+}
+
+.cookiefort-btn:disabled {
+	opacity: 0.65;
+	cursor: not-allowed;
+}
+
+.cookiefort-btn--primary,
+.cookiefort-admin .button-primary {
+	background: var(--cf-cta-bg) !important;
+	border-color: var(--cf-cta-bg) !important;
+	color: var(--cf-cta-text) !important;
+	border-radius: var(--cf-radius) !important;
+	font-weight: 700 !important;
+	box-shadow: none !important;
+	text-shadow: none !important;
+}
+
+.cookiefort-btn--primary:hover,
+.cookiefort-btn--primary:focus,
+.cookiefort-admin .button-primary:hover,
+.cookiefort-admin .button-primary:focus {
+	background: #45b888 !important;
+	border-color: #45b888 !important;
+	color: var(--cf-cta-text) !important;
+	filter: brightness(0.98);
+}
+
+.cookiefort-btn--secondary,
+.cookiefort-admin .button-secondary {
+	background: #fff !important;
+	border-color: var(--cf-outline-variant) !important;
+	color: var(--cf-on-surface-variant) !important;
+	border-radius: var(--cf-radius) !important;
+	font-weight: 600 !important;
+	box-shadow: none !important;
+}
+
+.cookiefort-btn--secondary:hover,
+.cookiefort-btn--secondary:focus,
+.cookiefort-admin .button-secondary:hover,
+.cookiefort-admin .button-secondary:focus {
+	background: rgb(52 168 83 / 10%) !important;
+	border-color: rgb(52 168 83 / 35%) !important;
+	color: var(--cf-mkt-primary) !important;
+}
+
+.cookiefort-btn--outline {
+	background: #fff;
+	border-color: var(--cf-outline-variant);
+	color: var(--cf-on-surface-variant);
+}
+
+.cookiefort-btn--outline:hover,
+.cookiefort-btn--outline:focus {
+	background: rgb(52 168 83 / 10%);
+	border-color: rgb(52 168 83 / 35%);
+	color: var(--cf-mkt-primary);
+}
+
+.cookiefort-status-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.cookiefort-status-list__item {
+	display: grid;
+	grid-template-columns: 140px 1fr;
+	gap: 8px 16px;
+	padding: 12px 0;
+	border-bottom: 1px solid var(--cf-outline-variant);
+}
+
+.cookiefort-status-list__item:last-child {
+	border-bottom: 0;
+	padding-bottom: 0;
+}
+
+.cookiefort-status-list__label {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--cf-on-surface-variant);
+}
+
+.cookiefort-status-list__value {
+	font-size: 14px;
+	color: var(--cf-on-surface);
+	word-break: break-word;
+}
+
+.cookiefort-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.cookiefort-badge--ok {
+	background: rgb(52 168 83 / 14%);
+	color: var(--cf-mkt-primary);
+}
+
+.cookiefort-badge--error {
+	background: rgb(220 38 38 / 10%);
+	color: #b91c1c;
+}
+
+.cookiefort-badge--neutral {
+	background: var(--cf-surface-container);
+	color: var(--cf-on-surface-variant);
+}
+
+.cookiefort-badge--mode {
+	background: rgb(0 108 73 / 10%);
+	color: var(--cf-mkt-primary);
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	letter-spacing: 0.02em;
+}
+
+.cookiefort-card__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin-top: 20px;
+	padding-top: 20px;
+	border-top: 1px solid var(--cf-outline-variant);
+}
+
+.cookiefort-verify-feedback {
+	font-size: 13px;
+	color: var(--cf-on-surface-variant);
+}
+
+.cookiefort-verify-feedback.is-success {
+	color: var(--cf-mkt-primary);
+	font-weight: 600;
+}
+
+.cookiefort-verify-feedback.is-error {
+	color: #b91c1c;
+	font-weight: 600;
+}
+
+.cookiefort-admin__footer {
+	margin-top: 24px;
+	padding: 14px 4px 0;
+	font-size: 12px;
+	color: var(--cf-on-surface-variant);
+}
+
+.cookiefort-admin__footer a {
+	color: var(--cf-mkt-primary);
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.cookiefort-admin__footer a:hover,
+.cookiefort-admin__footer a:focus {
+	text-decoration: underline;
+}
+
+/* Welcome / first-run */
+
+.cookiefort-admin--welcome {
+	max-width: 720px;
+}
+
+.cookiefort-welcome__hero {
+	margin: 8px 0 24px;
+	padding: 32px 28px 28px;
+	background: linear-gradient(135deg, var(--cf-surface-container-low) 0%, #fff 55%, var(--cf-surface-container-high) 100%);
+	border: 1px solid var(--cf-outline-variant);
+	border-radius: calc(var(--cf-radius) + 2px);
+	box-shadow: var(--cf-shadow);
+}
+
+.cookiefort-welcome__hero .cookiefort-admin__logo {
+	margin-bottom: 20px;
+	height: 40px;
+}
+
+.cookiefort-welcome__title {
+	margin: 0 0 12px;
+	padding: 0;
+	font-size: 1.65rem;
+	font-weight: 600;
+	line-height: 1.25;
+	color: var(--cf-on-surface);
+}
+
+.cookiefort-welcome__lead {
+	margin: 0 0 12px;
+	max-width: 38rem;
+	font-size: 15px;
+	line-height: 1.55;
+	font-weight: 600;
+	color: var(--cf-on-surface);
+}
+
+.cookiefort-welcome__copy {
+	margin: 0 0 24px;
+	max-width: 38rem;
+	font-size: 14px;
+	line-height: 1.6;
+	color: var(--cf-on-surface-variant);
+}
+
+.cookiefort-welcome__cta-group {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.cookiefort-welcome__trial-note {
+	margin: 0;
+	font-size: 12px;
+	line-height: 1.45;
+	color: var(--cf-on-surface-variant);
+}
+
+.cookiefort-welcome__connect {
+	margin-bottom: 8px;
+}
+
+.cookiefort-welcome__form input[type="text"].regular-text {
+	display: block;
+	max-width: 100%;
+	margin-bottom: 4px;
+}
+
+.cookiefort-welcome__form .description {
+	margin-bottom: 16px;
+}
+
+.cookiefort-welcome__form .button {
+	margin-top: 4px;
+}
